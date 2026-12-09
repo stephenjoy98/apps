@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "location-ticker",
+      "name": "Location Ticker",
+      "package": "io.github.stephenjoy98.heatmap",
+      "summary": "A heatmap of everywhere you've been",
+      "description": "Records where you go and turns it into a heatmap of your life on OpenStreetMap: the streets you walk, ride and drive most glow brightest. Trips, a Timeline, travel modes, a profile with stats, Insights, backups and friends.",
+      "icon": "icons/location-ticker.png",
+      "repo": "stephenjoy98/heat-map",
+      "apk": "^location-ticker-[0-9.]+\\.apk$"
+    },
+    {
+      "id": "mycopi",
+      "name": "Mycopi",
+      "package": "io.github.stephenjoy98.mycopi",
+      "summary": "Pictures for contacts without one",
+      "description": "Gives contacts without a picture one of their own, made from their name, the way Micopi did: Micopi 4's and Micopi 6's styles, letters or initials, Find online, and backups so you can put old photos back.",
+      "icon": "icons/mycopi.png",
+      "repo": "stephenjoy98/mycopi",
+      "apk": "^mycopi-[0-9.]+\\.apk$"
+    }
+  ]
+}

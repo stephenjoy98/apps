@@ -1,0 +1,24 @@
+# Apps by @stephenjoy98
+
+The list of Android apps built by [@stephenjoy98](https://github.com/stephenjoy98). Every app fetches
+[`apps.json`](apps.json) and shows it at the bottom of its About page: apps you have installed under **My apps**
+(tap to open), the others under **More apps** (tap for what it does, its GitHub releases, and Install).
+
+| App | What it does | Releases |
+| --- | --- | --- |
+| <img src="icons/location-ticker.png" width="48"> Location Ticker | A heatmap of everywhere you've been | [heat-map](https://github.com/stephenjoy98/heat-map/releases) |
+| <img src="icons/mycopi.png" width="48"> Mycopi | Pictures for contacts without one | [mycopi](https://github.com/stephenjoy98/mycopi/releases) |
+
+## Adding an app
+
+Add an entry to `apps.json` and a 256×256 PNG to `icons/` (full-bleed square, the app's adaptive icon cropped to its
+safe zone; the app rounds the corners). Fields:
+
+- `id`: short unique name; `name`; `package`: the Android application id (used to tell whether it's installed).
+- `summary`: one line; `description`: a short paragraph for the details sheet.
+- `icon`: path in this repository (apps load it from `https://raw.githubusercontent.com/stephenjoy98/apps/main/<icon>`).
+- `repo`: `owner/name` on GitHub; Install takes the newest stable release (`releases/latest`) and downloads the asset
+  whose name matches the regular expression `apk`.
+
+Keep `"version": 1` unless the format changes in a way older apps can't read; apps ignore fields they don't know.
+The repository must be public so apps can read it without signing in.
