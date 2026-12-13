@@ -8,6 +8,7 @@ The list of Android apps built by [@stephenjoy98](https://github.com/stephenjoy9
 | --- | --- | --- |
 | <img src="icons/location-ticker.png" width="48"> Location Ticker | A heatmap of everywhere you've been | [heat-map](https://github.com/stephenjoy98/heat-map/releases) |
 | <img src="icons/mycopi.png" width="48"> Mycopi | Pictures for contacts without one | [mycopi](https://github.com/stephenjoy98/mycopi/releases) |
+| <img src="icons/cookbook-recipes.png" width="48"> Cookbook Recipes | Your recipes, saved from anywhere | [recipes](https://github.com/stephenjoy98/recipes/releases) |
 
 ## Adding an app
 
